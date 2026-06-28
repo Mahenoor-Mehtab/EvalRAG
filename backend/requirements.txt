@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-community
+langchain-groq
+chromadb
+sentence-transformers
+pypdf2
+supabase
+clerk-backend-api
+python-jose
+pydantic-settings
+python-dotenv
+httpx

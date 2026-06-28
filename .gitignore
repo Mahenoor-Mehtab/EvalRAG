@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# ChromaDB
+backend/chromadb/
+
+# Node
+node_modules/
+dist/
+
+# Misc
+.DS_Store
