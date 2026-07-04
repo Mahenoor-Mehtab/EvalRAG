@@ -13,3 +13,4 @@ python-jose
 pydantic-settings
 python-dotenv
 httpx
+tiktoken
